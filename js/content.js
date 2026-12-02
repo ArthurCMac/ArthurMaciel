@@ -141,8 +141,8 @@ window.SITE = {
             { pt: "316º lugar geral entre 930 jogos", en: "316th overall out of 930 games" }
           ],
           descricao: {
-            pt: "Um dos primeiros jogos em que trabalhei em equipe e que concluí de verdade, feito para a Scream Jam. Esse jogo Me ensinou bastante sobre Escopo, Game Design, e colaboração em equipe.",
-            en: "One of the first games I worked on as a team and truly finished, made for Scream Jam. This game taught me a lot about scope, game design, and team collaboration."
+            pt: "Um dos primeiros jogos em que trabalhei em equipe e que concluí de verdade, feito para a Scream Jam. Esse jogo Me ensinou bastante sobre Escopo, Game Design, e colaboração em equipe. O player é um pequeno Roomba e queria replicar como os roombas se mexem no jogo, fazendo que o player pudesse se locomover para cima ou para baixo, precisando rotacionar para mudar de direção. O objetivo do jogo é coletar peças para um robô, enquanto se evita um inimigo que persegue o player.",
+            en: "One of the first games I worked on as a team and truly finished, made for Scream Jam. This game taught me a lot about scope, game design, and team collaboration. The player is a small Roomba, and I wanted to replicate how Roombas move in the game, allowing the player to move up or down, needing to rotate to change direction. The objective of the game is to collect parts for a robot while avoiding an enemy that chases the player."
           },
           papel: [
             { pt: "Prototipação e Game Design.", en: "Prototyping and Game Design." },
@@ -151,17 +151,17 @@ window.SITE = {
             { pt: "Sound Design.", en: "Sound Design." },
           ],
           desafio: {
-            pt: "O maior desafio foi o escopo. O jogo começou como uma experiência com uma história mais profunda, mas decidimos focar em uma jogabilidade mais arcade, inspirada em Slender. Cortar o escopo e enfrentar o scope creep foi o principal ensinamento técnico do projeto.",
-            en: "The biggest challenge was scope. The game started as an experience with a deeper story, but we decided to focus on a more arcade gameplay inspired by Slender. Cutting scope and dealing with scope creep was the main technical lesson of the project."
+            pt: "O maior desafio foi o escopo. O jogo começou como uma experiência mais profunda em suas mecânicas de gameplay, mas decidimos focar em uma jogabilidade mais arcade, inspirada em Slenderman, sendo o objetivo do jogo coletar peças para um robô. Enfrentar o scope creep foi o principal ensinamento técnico do projeto.",
+            en: "The biggest challenge was scope. The game started as an experience with a deeper gameplay mechanics, but we decided to focus on a more arcade gameplay inspired by Slenderman, with the objective of the game being to collect parts for a robot. Dealing with scope creep was the main technical lesson of the project."
           },
           resultado: {
-            pt: "26º lugar na categoria Criatividade e 316º lugar geral entre 930 jogos. O jogo foi bem recebido na jam, e um participante chegou a gravar um vídeo jogando e publicá-lo no YouTube.",
-            en: "26th place in the Creativity category and 316th overall out of 930 games. The game was well received in the jam, and a participant even recorded a video playing it and posted it on YouTube."
+            pt: "Apesar de enfrentar vários desafios, o jogo obteve 26º lugar na categoria Criatividade e 316º lugar geral entre 930 jogos. O jogo foi bem recebido na jam, e um participante chegou a gravar um vídeo jogando e publicá-lo no YouTube. Além disso, aprendi bastante sobre escopo, Game Design e colaboração em equipe.",
+            en: "Despite facing several challenges, the game placed 26th in the Creativity category and 316th overall out of 930 games. The game was well received in the jam, and a participant even recorded a video playing it and posted it on YouTube. Additionally, I learned a lot about scope, game design, and team collaboration."
           },
           aprendizados: [
-            { pt: "Acerto: o estilo de arte simples facilitou a entrega do jogo.", en: "What worked: the simple art style made it easier to deliver the game." },
-            { pt: "Erro: ruas sem saída tiravam do jogador a chance de criar um plano de fuga e evadir o inimigo sem perder uma vida. Hoje evito becos sem saída no Level Design.", en: "Mistake: dead-end streets took away the player's chance to plan an escape and evade the enemy without losing a life. Now I avoid dead ends in level design." },
-            { pt: "Erro: o cenário precisava de diferenças visuais entre as áreas, para o jogador saber se já passou por ali.", en: "Mistake: the scenery needed visual differences between areas, so players could tell whether they had already been there." },
+            { pt: "O estilo de arte simples facilitou a entrega do jogo.", en: "The simple art style made it easier to deliver the game." },
+            { pt: "Ruas sem saída tiravam do jogador a chance de criar um plano de fuga e evadir o inimigo sem perder uma vida. Hoje, se tivesse que refazer esse jogo, evitaria becos sem saída no Level Design.", en: "Dead-end streets took away the player's chance to plan an escape and evade the enemy without losing a life. Now, if I had to redo this game, I would avoid dead ends in level design." },
+            { pt: "O cenário precisava de diferenças visuais entre as áreas, para facilitar para o jogador conseguir se orientar pelo mapa e ter maior facilidade em encontrar os itens.", en: "The game needed visual differences between areas, so players could navigate the map more easily and find items with greater ease." },
             { pt: "Escopo e scope creep: o que aprendi aqui guiou o Work Harder.", en: "Scope and scope creep: what I learned here guided Work Harder." }
           ],
           tags: ["Godot", "GDScript", "2D"],
