@@ -55,10 +55,16 @@ window.SITE = {
       // { rotulo: { pt: "Modalidade", en: "Work mode" }, valor: { pt: "Presencial, híbrido ou remoto", en: "On-site, hybrid or remote" } },
       // { rotulo: { pt: "Disponibilidade", en: "Availability" }, valor: { pt: "Meio período, a partir de ...", en: "Part-time, from ..." } },
     ],
-    /* Botões da abertura. O currículo precisa estar em assets/docs/curriculo.pdf */
+    /* Botões da abertura. Coloque os dois PDFs em assets/docs/ */
     acoes: [
       { rotulo: { pt: "Ver projetos", en: "View projects" }, url: "#projetos", principal: true },
-      { rotulo: { pt: "Currículo (PDF)", en: "Resume (PDF)" }, url: "assets/docs/curriculo.pdf", download: true },
+      {
+        rotulo: { pt: "Currículo (PDF)", en: "Resume (PDF)" },
+        url: {
+          pt: "assets/docs/Curriculo_PTBR.pdf",
+          en: "assets/docs/Resume_EN.pdf"
+        }
+      },
       { rotulo: "GitHub", url: "https://github.com/arthurcmac" },
       { rotulo: { pt: "Contato", en: "Contact" }, url: "#contato" }
     ],

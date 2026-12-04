@@ -36,7 +36,19 @@
   const paras = (v) => list(v).map((t) => h("p", { text: t }));
   const pontos = (v) => h("ul", { class: "pontos" }, list(v).map((t) => h("li", { text: t })));
   const bloco = (k, corpo) => h("section", { class: "bloco" }, h("h4", { text: u(k) }), corpo);
-  const btn = (a, principal) => h("a", { class: "btn" + (principal ? " btn--principal" : ""), href: a.url, target: ext(a.url) ? "_blank" : null, rel: ext(a.url) ? "noopener" : null, download: a.download ? true : null, text: L(a.rotulo) });
+  const btn = (a, principal) => {
+    const url = L(a.url);
+    const externo = ext(url);
+    const pdf = /\.pdf(?:$|[?#])/i.test(url);
+    return h("a", {
+      class: "btn" + (principal ? " btn--principal" : ""),
+      href: url,
+      target: externo || pdf ? "_blank" : null,
+      rel: externo ? "noopener" : null,
+      download: a.download && !pdf ? true : null,
+      text: L(a.rotulo)
+    });
+  };
 
   /* Mídia: imagem, gif, video (arquivo) e youtube */
   function midia(m, capa) {
