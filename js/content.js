@@ -98,9 +98,9 @@ window.SITE = {
             { pt: "Criei a base do sistema de upgrades.", en: "I built the foundation of the upgrade system" }
           ],
           equipe: [
-            { pt: "Meu colega (), estava também responsável pela programação e ajudou a polir as mecânicas bases, adicionando mais conteúdo. Além disso, ficou responsável por fazer a cutscene.", en: "A programming teammate improved the upgrade system, added more content and made the cutscene." },
-            { pt: "Minha Colega (), estava responsável pela a arte do jogo, desde da animação do player carimbando, até para a criação dos sprites 2D desenhados", en: "My teammate was responsible for the game's art, from the player's stamping animation to the creation of the 2D sprites." },
-            { pt: "Meu colega (), ficou responsável pela música do jogo.", en: "My teammate was responsible for the game's music." },
+            { pt: "Meu colega Ricardo, conhecido como Toasted_Toast, estava também responsável pela programação e ajudou a polir as mecânicas bases, adicionando mais conteúdo. Além disso, ficou responsável por fazer a cutscene.", en: "A programming teammate Named Ricardo, known as Toasted_Toast, improved the upgrade system, added more content and made the cutscene." },
+            { pt: "Minha Colega Ana Sophia, conhecida como SoohNana, estava responsável pela a arte do jogo, desde da animação do player carimbando, até para a criação dos sprites 2D desenhados", en: "My teammate Ana Sophia, known as SoohNana, was responsible for the game's art, from the player's stamping animation to the creation of the 2D sprites." },
+            { pt: "Meu colega João Gabriel, conhecido como Cacto_Lontra, ficou responsável pela música do jogo.", en: "My teammate João Gabriel, known as Cacto_Lontra, was responsible for the game's music." },
           ],
           desafio: {
             pt: "O jogo era simples e quase sem dificuldade técnica, então o desafio foi manter o escopo pequeno e deixar espaço para polimento. Usei o que aprendi com os erros de escopo do Limpar e deixei os testes com jogadores guiarem o que melhorar.",
